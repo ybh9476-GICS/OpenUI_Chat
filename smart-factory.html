@@ -99,8 +99,7 @@ pre{margin:0;padding:18px 21px 20px;overflow:auto;tab-size:2}
 .code.text button{color:#365074}
 .code.text button:hover{background:#dae7f6}
 iframe{border:0;display:block;width:100%;height:488px}
-.mock{border-radius:14px;border:1px solid #d2e1f4;background:radial-gradient(#c5d8ee 1px,transparent 1px) 0 0/15px 15px,#f4f8ff;padding:20px 8px;margin:24px 0;position:relative}
-.mock>small{display:block;text-align:center;color:#415f84;font-weight:600}
+.mock{border-radius:14px;overflow:hidden;border:1px solid #d1dff0;box-shadow:0 8px 25px #183a6510;background:#fff;margin:20px 0}.mock iframe{height:680px}
 .flow{display:flex;flex-wrap:wrap;gap:9px 11px;background:#f4f8ff;border:1px solid #d9e5f5;border-radius:10px;padding:18px;align-items:center;margin:19px 0}
 .flow span{background:white;border:1px solid #d6e2f3;border-radius:6px;padding:6px 11px;font-size:14px;font-weight:620}
 .flow i{color:var(--blue);font-style:normal}
@@ -130,7 +129,7 @@ mark{color:#164db8;background:#deedff;border-radius:2px}
 #menu,#mobile,.printnote{display:none}
 @media(max-width:1050px){header nav{gap:19px;margin-left:6px}.frame{gap:42px;grid-template-columns:221px minmax(0,1fr)}.intro p{max-width:95%;font-size:16px}.intro p br{display:none}.hero .wrap{min-height:350px}.factory{right:-5%}header .row{gap:12px}}
 @media(max-width:860px){header nav,aside,.widehide,kbd{display:none}.frame{display:block;padding-top:32px}#menu{display:flex;margin-left:0}.intro{max-width:54%}.intro .btn{font-size:14px;padding:0 12px}h1{font-size:clamp(32px,5.1vw,44px)}.brand{font-size:17px}.wrap{width:92%}#mobile:popover-open,#mobile.open{display:block;position:fixed;z-index:9;top:var(--top);right:0;width:min(330px,96%);padding:14px 24px 24px;max-height:calc(100dvh - var(--top));overflow:auto;background:#fff;box-shadow:0 18px 34px #0c326233}#mobile a{display:block;padding:7px 0;color:var(--ink);font-size:14px}#mobile span{margin-right:13px;color:var(--blue);font-family:monospace}#mobile summary{padding:10px 0;font-weight:650}.hero .wrap{min-height:315px}.intro{padding:40px 0}.factory{width:54%}}
-@media(max-width:680px){:root{--top:60px}.hero .wrap{display:block}.factory{display:block;position:relative;right:auto;width:min(112%,460px);margin:-8px auto -4px;left:50%;transform:translateX(-50%)}.intro{max-width:100%;padding:36px 0 0}.intro p{margin-bottom:18px;max-width:none}.tagline{font-size:11px}h1{font-size:clamp(32px,8vw,43px);margin:14px 0}.intro .actions{margin-bottom:20px}header .btn,header #print,header #find{min-width:35px;padding:0;border:0;margin:0;background:white}header .actions{gap:3px;flex-wrap:nowrap}.brand{font-size:16px;gap:7px}.brand svg{width:28px}.wrap{width:90%}.sectionhead{gap:10px}.sectionhead>b{height:32px;min-width:32px;font-size:15px}.question{padding:14px;gap:10px}.question p{font-size:15px}.question br{display:none}body{font-size:15.5px}article h3{font-size:21px}article h4{font-size:18px}article section+section{margin-top:46px;padding-top:35px}.blueprint{padding:10px}.blueprint .split{gap:6px}.blueprint .split div{padding:7px}.tbl table{font-size:14px}th,td{padding:10px}tbody td:first-child{min-width:80px}table:has(th:nth-child(3)){min-width:470px}.code pre{font-size:13px;padding:13px}.mock{padding:14px 0}.file{padding:13px;gap:10px}.file i{flex-shrink:0}footer{font-size:13px}}
+@media(max-width:680px){:root{--top:60px}.hero .wrap{display:block}.factory{display:block;position:relative;right:auto;width:min(112%,460px);margin:-8px auto -4px;left:50%;transform:translateX(-50%)}.intro{max-width:100%;padding:36px 0 0}.intro p{margin-bottom:18px;max-width:none}.tagline{font-size:11px}h1{font-size:clamp(32px,8vw,43px);margin:14px 0}.intro .actions{margin-bottom:20px}header .btn,header #print,header #find{min-width:35px;padding:0;border:0;margin:0;background:white}header .actions{gap:3px;flex-wrap:nowrap}.brand{font-size:16px;gap:7px}.brand svg{width:28px}.wrap{width:90%}.sectionhead{gap:10px}.sectionhead>b{height:32px;min-width:32px;font-size:15px}.question{padding:14px;gap:10px}.question p{font-size:15px}.question br{display:none}body{font-size:15.5px}article h3{font-size:21px}article h4{font-size:18px}article section+section{margin-top:46px;padding-top:35px}.blueprint{padding:10px}.blueprint .split{gap:6px}.blueprint .split div{padding:7px}.tbl table{font-size:14px}th,td{padding:10px}tbody td:first-child{min-width:80px}table:has(th:nth-child(3)){min-width:470px}.code pre{font-size:13px;padding:13px}.mock{padding:0}.file{padding:13px;gap:10px}.file i{flex-shrink:0}footer{font-size:13px}}
 @media print{body{font-size:10pt;color:#152439}.hero{background:white}.intro{max-width:67%;padding:10px 0 20px}.hero .wrap{min-height:0}.factory{width:36%;right:0}h1{font-size:30px}.wrap{width:100%}header,aside,footer,.actions,.bar button,#mobile,dialog,iframe,.mock{display:none!important}.frame{display:block;padding:18px 0}article{max-width:none}article section+section{break-before:page}article h3,article h4,article h5,.sectionhead{break-after:avoid}table{font-size:9pt}.code,.code .bar,pre{background:#f6f8fa!important;color:#16334f!important;white-space:pre-wrap;overflow-wrap:anywhere}pre,code{font-size:9pt}.tbl{overflow:visible}.question,tr,.code,.blueprint,.file{break-inside:avoid}.printnote{display:block}a{color:inherit}.file{padding:5px}*{print-color-adjust:exact}}</style></head>
 <body id="top"><header><div class="wrap row">
 <a class="brand" href="#top"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="m18 1 16 9-16 9L2 10z" fill="#347df7"/><path d="M2 13l14.5 8.2V35L2 26.6z" fill="#1048b5"/><path d="M19.5 21.2 34 13v13.6L19.5 35z" fill="#1f69e7"/><path d="m11 10 7-3.8 7 3.8-7 4z" fill="#dbebff"/></svg>디지털트윈 기술 노트</a>
@@ -526,177 +525,572 @@ mark{color:#164db8;background:#deedff;border-radius:2px}
 <p>이렇게 구현하면 사용자별 UI 저장, 이전 버전 복구, 수동 편집 기능도 함께 제공하기 좋습니다.</p>
 
 <h3 id="q1-6" data-section><em>06</em>실제 사용자 화면 예시</h3>
-<p>아래는 디지털트윈에서 설비를 선택했을 때 나타나는 정보창을 가정한 예시입니다.</p>
-<p>미리보기를 선택하고 내 화면에 적용하거나, AI 서버 중단 상태에서 데이터 갱신을 시험해 볼 수 있습니다. 실제 AI와 설비에 연결하지 않은 모의 화면입니다.</p>
-<div class="mock"><small>포장 라인 A · 정보창 시뮬레이션</small><iframe title="포장기 PK-03 정보창 체험" id="panel-demo" sandbox="allow-scripts" referrerpolicy="no-referrer" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;ko&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;style&gt;html,body{margin:0;color-scheme:light}body{overflow:hidden}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;div id=&quot;twin-inline-kit&quot; class=&quot;viz-dotted-background&quot; lang=&quot;ko&quot;&gt;
-  &lt;style&gt;
-    #twin-inline-kit {padding:14px 8px;container-type:inline-size}
-    #twin-inline-kit .machine {
-      --paper:light-dark(#fff,#171e25);--ink:light-dark(#1a2733,#eaf3fe);
-      --quiet:light-dark(#526373,#afbfce);--rule:light-dark(#d9e1e8,#374755);
-      --wash:light-dark(#f1f6f9,#1e2936);--good:light-dark(#026858,#60d6bb);
-      --brand:light-dark(#0b6098,#8acbff);--onbrand:light-dark(#fff,#0c2036);
-      --alert:light-dark(#9e3804,#ffbd85);
-      margin:auto;max-width:606px;border:1px solid var(--rule);border-radius:16px;
-      color:var(--ink);background:var(--paper);font:14px/1.5 &quot;Pretendard&quot;,&quot;Malgun Gothic&quot;,system-ui,sans-serif;
-      font-variant-numeric:tabular-nums;letter-spacing:-.02em;word-break:keep-all
-    }
-    #twin-inline-kit .machine * {box-sizing:border-box}
-    #twin-inline-kit .strip {display:flex;align-items:center;flex-wrap:wrap;gap:7px 14px;justify-content:space-between}
-    #twin-inline-kit .cap {padding:16px 18px 12px;border-bottom:1px solid var(--rule)}
-    #twin-inline-kit .label {font-size:12px;color:var(--quiet)}
-    #twin-inline-kit .rig {display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:4px 0 7px}
-    #twin-inline-kit .rig h3 {margin:0;font-size:19px;color:var(--ink);font-weight:650;line-height:1.45}
-    #twin-inline-kit .green {color:var(--good);font-size:13px;font-weight:600}
-    #twin-inline-kit .panel {padding:14px 18px 18px}
-    #twin-inline-kit .title {font-weight:600;font-size:14px}
-    #twin-inline-kit .mode {font-size:12px;color:var(--brand);font-weight:600}
-    #twin-inline-kit .numbers {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
-    #twin-inline-kit .number {border-radius:8px;background:var(--wash);padding:12px 14px;display:grid;gap:4px}
-    #twin-inline-kit .mainvalue {font-weight:640;font-size:24px;line-height:1.3;letter-spacing:-.025em}
-    #twin-inline-kit .mainvalue small {font-size:14px;font-weight:500}
-    #twin-inline-kit .accent {color:var(--brand)}
-    #twin-inline-kit .bars {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin-top:8px}
-    #twin-inline-kit .column {display:flex;align-items:center;flex-direction:column;justify-content:flex-end;gap:3px;font-size:12px}
-    #twin-inline-kit .column i {display:block;border-radius:3px 3px 0 0;width:65%;max-width:42px;background:var(--brand)}
-    #twin-inline-kit .editor {padding:14px 18px;background:var(--wash);border-block:1px solid var(--rule)}
-    #twin-inline-kit .editor select {display:block;background:var(--paper);color:var(--ink);font:inherit;width:100%;margin:8px 0 10px;padding:8px 6px;border-radius:7px;border:1px solid var(--rule)}
-    #twin-inline-kit button {border:1px solid var(--rule);background:var(--paper);color:var(--ink);min-height:35px;padding:6px 12px;font:inherit;font-size:13px;font-weight:550;border-radius:8px;cursor:pointer}
-    #twin-inline-kit button.primary {background:var(--brand);border-color:var(--brand);color:var(--onbrand)}
-    #twin-inline-kit button:disabled {opacity:.54;cursor:default}
-    #twin-inline-kit button:hover:enabled {filter:brightness(.93)}
-    #twin-inline-kit [hidden] {display:none!important}
-    #twin-inline-kit .buttons {display:flex;gap:7px;flex-wrap:wrap}
-    #twin-inline-kit .foot {padding:10px 18px 12px}
-    #twin-inline-kit .offline {display:flex;align-items:center;gap:7px;font-size:13px}
-    #twin-inline-kit .offline input {width:16px;height:16px;margin:0;accent-color:var(--brand)}
-    #twin-inline-kit .note {font-size:13px;color:var(--quiet);margin-top:9px}
-    #twin-inline-kit .warn {color:var(--alert)}
-    #twin-inline-kit .logrow {display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:13px}
-    @container (max-width:430px) {
-      #twin-inline-kit .machine :is(.panel,.cap,.editor,.foot){padding-inline:11px}
-      #twin-inline-kit .number{padding:10px}
-      #twin-inline-kit .mainvalue{font-size:20px}
-      #twin-inline-kit .column,#twin-inline-kit .column .label{font-size:11px}
-      #twin-inline-kit button{padding-inline:9px}
-    }
-    @media (pointer:coarse) {#twin-inline-kit button,#twin-inline-kit .offline,#twin-inline-kit .editor select{min-height:44px}}
-  &lt;/style&gt;
-  &lt;section class=&quot;machine&quot; aria-label=&quot;포장기 정보창 변경 시뮬레이션&quot;&gt;
-    &lt;div class=&quot;cap&quot;&gt;
-      &lt;div class=&quot;label&quot;&gt;라인 A　/　포장 공정　·　모의 데이터&lt;/div&gt;
-      &lt;div class=&quot;rig&quot;&gt;&lt;h3&gt;포장기 PK-03&lt;/h3&gt;&lt;span class=&quot;green&quot;&gt;● 가동 중&lt;/span&gt;&lt;/div&gt;
-      &lt;div class=&quot;strip label&quot;&gt;&lt;span&gt;중요 경보 없음　·　고정 표시&lt;/span&gt;&lt;span id=&quot;pk-time&quot;&gt;수집 정상　14:00&lt;/span&gt;&lt;/div&gt;
-    &lt;/div&gt;
-    &lt;div class=&quot;panel&quot;&gt;
-      &lt;div class=&quot;strip&quot;&gt;&lt;span class=&quot;title&quot; id=&quot;pk-heading&quot;&gt;현재 교대&lt;/span&gt;&lt;span class=&quot;mode&quot; id=&quot;pk-mode&quot;&gt;기본 화면&lt;/span&gt;&lt;/div&gt;
-      &lt;div id=&quot;pk-content&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
-    &lt;/div&gt;
-    &lt;div class=&quot;editor&quot;&gt;
-      &lt;label for=&quot;pk-request&quot; class=&quot;title&quot;&gt;AI에 요청할 변경 예시&lt;/label&gt;
-      &lt;select id=&quot;pk-request&quot;&gt;
-        &lt;option value=&quot;hour&quot;&gt;최근 1시간 불량률과 10분별 생산량&lt;/option&gt;
-        &lt;option value=&quot;quality&quot;&gt;불량 유형별 수량을 표로 보기&lt;/option&gt;
-        &lt;option value=&quot;locked&quot;&gt;고정된 중요 경보 숨기기&lt;/option&gt;
-      &lt;/select&gt;
-      &lt;div class=&quot;strip&quot;&gt;
-        &lt;div class=&quot;buttons&quot;&gt;
-          &lt;button type=&quot;button&quot; class=&quot;primary&quot; id=&quot;pk-preview&quot;&gt;미리보기&lt;/button&gt;
-          &lt;button type=&quot;button&quot; class=&quot;primary&quot; id=&quot;pk-save&quot; hidden&gt;내 화면에 적용&lt;/button&gt;
-          &lt;button type=&quot;button&quot; id=&quot;pk-cancel&quot; hidden&gt;취소&lt;/button&gt;
-        &lt;/div&gt;
-        &lt;button type=&quot;button&quot; id=&quot;pk-original&quot; hidden&gt;기본 화면 복원&lt;/button&gt;
-      &lt;/div&gt;
-      &lt;div id=&quot;pk-note&quot; class=&quot;note&quot; role=&quot;status&quot;&gt;&lt;/div&gt;
-    &lt;/div&gt;
-    &lt;div class=&quot;strip foot&quot;&gt;
-      &lt;label class=&quot;offline&quot;&gt;&lt;input type=&quot;checkbox&quot; id=&quot;pk-off&quot;&gt;AI 서버 중단 시험&lt;/label&gt;
-      &lt;button id=&quot;pk-update&quot; type=&quot;button&quot;&gt;10분 후 데이터 보기&lt;/button&gt;
-    &lt;/div&gt;
-  &lt;/section&gt;
+<p>채팅으로 포장기 정보창을 구성해 보세요. “오늘 생산량과 불량률만 보여줘”라고 입력한 뒤 “아래에 시간대별 생산량 그래프도 추가해 줘”처럼 이어서 편집할 수 있습니다.</p>
+<p>실제 설비나 LLM에 연결하지 않고 이 파일에서 한국어 요청을 해석하는 모의 화면입니다. 저장은 현재 브라우저에만 적용됩니다.</p>
+<div class="mock"><iframe title="포장기 PK-03 대화형 정보창 체험" id="panel-demo" sandbox="allow-scripts" referrerpolicy="no-referrer" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;ko&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;PK-03 대화형 정보창&lt;/title&gt;
+&lt;style&gt;
+*{box-sizing:border-box}
+:root{--ink:#162f50;--blue:#1858d8;--edge:#dbe5f2;--dim:#516985;--paper:#f3f7fd;color-scheme:light}
+html{overflow:hidden}body{margin:0;font:14px/1.52 &quot;Pretendard&quot;,&quot;Apple SD Gothic Neo&quot;,&quot;Malgun Gothic&quot;,system-ui,sans-serif;color:var(--ink);letter-spacing:-.025em;font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:anywhere}
+h2,h3,p{margin:0}
+button,textarea{color:inherit;font:inherit;letter-spacing:inherit}
+button{display:inline-flex;align-items:center;justify-content:center;gap:5px;cursor:pointer;min-height:34px;padding:6px 10px;font-weight:600;font-size:13px;border-radius:7px;background:white;border:1px solid #cbd9ea}
+button:hover:not(:disabled){background:#f1f6ff;border-color:#91b5f8}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible, summary:focus-visible{outline:2px solid #1257cf;outline-offset:2px}
+button.primary{background:var(--blue);border-color:var(--blue);color:white}
+button.primary:hover:not(:disabled){background:#1148b0}
+button.flat{border-color:transparent;background:transparent;color:var(--dim);padding-inline:5px}
+svg{vertical-align:middle;flex-shrink:0}
+[hidden]{display:none!important}
+header,footer,.line,.flex,.compose,.chat-title,.row,.foot-tools,.demo-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,footer,.line,.compose,.chat-title,.demo-controls{justify-content:space-between}
+header{background:#112e54;color:white;padding:15px 18px}
+header .flex{gap:12px}
+.equipment{display:flex;align-items:center;gap:9px}
+.equipment h2{font-size:18px;font-weight:680;letter-spacing:-.03em}
+.equipment small{font-size:12px;color:#c7d9f1}
+.state{color:#72ead4;font-weight:620;font-size:12px;white-space:nowrap}
+.fixed{color:#e2ecfa;font-size:12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(305px,1fr);align-items:stretch}
+.board{min-width:0;background:#f1f5fc;padding:16px;display:flex;flex-direction:column;gap:13px}
+.line h3,.chat-title h3{font-weight:700;font-size:15px}
+.status{background:#e1ebff;color:#1855c7;display:inline-flex;padding:3px 9px;font-weight:650;font-size:12px;border-radius:5px}
+.status.changed{background:#fff0d9;color:#945008}
+#tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;grid-auto-flow:row;align-content:start;overflow-y:auto;max-height:465px;scrollbar-width:thin;padding:2px}
+.tile{--tone:#1058cd;--wash:white;min-width:0;position:relative;border:1px solid var(--edge);box-shadow:0 1px 3px #263f6110;border-radius:11px;background:var(--wash);padding:13px 14px;overflow-wrap:anywhere}
+.tile.wide,.tile:only-child{grid-column:1/-1}
+.tile.tint .value{color:var(--tone)}.tile.hit{border-color:color-mix(in srgb,var(--tone) 40%,white)}
+.tile.cursor{box-shadow:0 0 0 1px #658ee7}
+.tile-head{display:flex;align-items:center;gap:5px;justify-content:space-between;font-size:13px;font-weight:680}
+.tile-period{font-size:12px;color:var(--dim);margin-top:3px}
+.value{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px;font-size:clamp(23px,3.2vw,29px);letter-spacing:-.05em;font-weight:700;line-height:1.25;margin-top:10px}
+.value span{font-size:14px;font-weight:500;letter-spacing:0}
+.value b{font-weight:700}
+.tile.small .value{font-size:20px}.tile.small{padding:9px}.big .value{font-size:36px}
+.rule{font-size:12px;margin-top:8px;color:var(--dim)}
+.hit .value,.hit .rule,.hit .tile-head{color:var(--tone)}
+.remove{color:#6b809c;min-width:24px;min-height:24px;border:0;background:transparent;padding:0;line-height:1;font-size:16px}
+.chartbox{margin-top:7px;color:var(--tone)}
+.chartbox svg{width:100%;height:auto;display:block}
+.chartbox text{font-family:inherit;font-weight:500;letter-spacing:0;fill:#48617e}
+.tip{font-size:12px;color:var(--dim)}
+.tablebox{max-height:161px;overflow:auto;scrollbar-width:thin}
+table{width:100%;font-size:12px;border-spacing:0;margin-top:8px}
+td,th{padding:5px 3px;border-bottom:1px solid #e6ecf3;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{background:#f2f6fb;position:sticky;top:0;color:var(--dim)}
+.legend{display:grid;font-size:13px;gap:7px;flex:1;min-width:118px}
+.legend i{display:inline-block;width:8px;height:8px;margin-right:6px;border-radius:2px}
+.pie{display:flex;align-items:center;justify-content:center;min-width:0;margin:16px 0 2px;gap:16px;flex-wrap:wrap}
+.donut{width:108px;height:108px;border-radius:50%;display:grid;place-items:center}
+.donut b{background:var(--wash);height:68%;width:68%;display:grid;place-content:center;border-radius:50%}
+.board .foot-tools{margin-top:auto;justify-content:flex-end;gap:6px}.board .foot-tools button{padding-inline:8px}.board .foot-tools button:first-child{margin-right:auto}
+.chat{min-width:0;padding:16px;background:white;border-left:1px solid var(--edge);display:flex;flex-direction:column;gap:11px}
+.chat-title h3{display:flex;align-items:center;gap:7px}
+.chat-title svg{color:var(--blue)}
+#log{height:163px;flex:1 0 163px;max-height:265px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c7d5ef transparent;display:flex;flex-direction:column;gap:11px;padding:4px 4px 5px 0}
+.bubble{padding:10px 13px;border-radius:3px 13px 13px 13px;max-width:95%;background:#f0f4fa;font-size:13px;align-self:flex-start;white-space:pre-line;line-height:1.65}
+.mine{background:#1958cf;color:white;border-radius:13px 3px 13px 13px;align-self:flex-end}
+.bubble.error{background:#fff4e4;color:#804200}
+.examples{display:flex;flex-wrap:wrap;gap:5px}
+.examples button{min-height:30px;color:#225bb7;font-size:12px;padding:5px 9px;font-weight:550;border:1px solid #cddff9;background:#f8fbff;border-radius:16px}
+.examples button:hover:not(:disabled){background:#eaf2ff}
+.inputwrap{border:1px solid #b4c9ea;border-radius:11px;padding:10px;box-shadow:0 2px 5px #1335670c}
+.inputwrap:focus-within{box-shadow:0 0 0 3px #2067ec1a;border-color:#377dec}
+textarea{display:block;width:100%;height:54px;min-height:48px;max-height:130px;border:none;background:none;resize:none;outline:none;line-height:1.52;padding:0 1px;overflow:auto}
+textarea::placeholder{color:#74849c}
+.compose{padding-top:6px;gap:3px}
+.compose small{font-size:11.5px;color:var(--dim)}
+#send{min-height:32px;padding:5px 12px}
+footer{padding:10px 16px;border-top:1px solid var(--edge);font-size:12px;color:var(--dim);background:white}
+footer label{display:flex;gap:5px;align-items:center;cursor:pointer}
+footer input{accent-color:var(--blue);margin:0;height:15px;width:15px}
+footer button{font-size:12px;min-height:30px}
+details{padding:0 16px 13px;color:var(--dim);background:white;font-size:13px}
+details summary{cursor:pointer;color:#285ba7;font-size:13px;font-weight:600;line-height:32px}
+details p{margin:6px 0 0;line-height:1.65}
+#savedStatus{width:100%;color:var(--dim);font-size:12px;text-align:right}
+@media(max-width:690px){
+.grid{display:flex;flex-direction:column}
+header{padding:11px 13px;gap:5px}
+header .flex{gap:6px}.fixed{font-size:11.5px;gap:9px}
+.board,.chat{padding:12px;gap:9px}.chat{border-top:1px solid var(--edge);border-left:0}
+#tiles{max-height:340px;gap:7px}.tile{padding:10px}.tile-period{font-size:11px}
+#log{height:146px;max-height:180px;flex-basis:146px}.chat-title button{min-height:28px}
+textarea{font-size:16px}footer{padding:11px 12px}.foot-tools button{font-size:12px;padding:6px 8px}.examples button{font-size:12px}.equipment h2{font-size:16px}
+}
+@media(max-width:380px){.equipment small{display:none}.tile-head{font-size:12px}.tile{padding:8px}.board,.chat{padding:9px}.compose small{font-size:11px}.value{font-size:21px}.big .value{font-size:28px}.remove{min-width:20px}.fixed{font-size:11px}}
+&lt;/style&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;
+ &lt;div class=&quot;flex&quot;&gt;&lt;div class=&quot;equipment&quot;&gt;&lt;small&gt;라인 A&lt;/small&gt;&lt;h2&gt;포장기 PK-03&lt;/h2&gt;&lt;/div&gt;&lt;span class=&quot;state&quot;&gt;● 가동 중&lt;/span&gt;&lt;/div&gt;
+ &lt;div class=&quot;fixed&quot;&gt;&lt;span&gt;중요 경보 없음&lt;/span&gt;&lt;span id=&quot;clock&quot;&gt;14:00 기준&lt;/span&gt;&lt;span&gt;모의 데이터&lt;/span&gt;&lt;/div&gt;
+&lt;/header&gt;
+&lt;div class=&quot;grid&quot;&gt;
+ &lt;section class=&quot;board&quot; aria-label=&quot;정보창 편집 결과&quot;&gt;
+   &lt;div class=&quot;line&quot;&gt;&lt;h3&gt;내 정보창&lt;/h3&gt;&lt;span class=&quot;status&quot; id=&quot;badge&quot;&gt;기본 화면&lt;/span&gt;&lt;/div&gt;
+   &lt;div id=&quot;tiles&quot;&gt;&lt;/div&gt;
+   &lt;div class=&quot;foot-tools&quot;&gt;&lt;button id=&quot;undo&quot; disabled&gt;↶ 실행 취소&lt;/button&gt;&lt;button id=&quot;discard&quot; hidden&gt;변경 취소&lt;/button&gt;&lt;button id=&quot;reset&quot;&gt;기본값&lt;/button&gt;&lt;button class=&quot;primary&quot; id=&quot;save&quot; disabled&gt;내 화면에 저장&lt;/button&gt;&lt;p id=&quot;savedStatus&quot; role=&quot;status&quot;&gt;&lt;/p&gt;&lt;/div&gt;
+ &lt;/section&gt;
+ &lt;section class=&quot;chat&quot; aria-label=&quot;채팅으로 표시 변경&quot;&gt;
+   &lt;div class=&quot;chat-title&quot;&gt;&lt;h3&gt;&lt;svg width=&quot;19&quot; height=&quot;19&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.8&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M5 3h14a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-9l-6 3v-4a3 3 0 0 1-2-3V6a3 3 0 0 1 3-3Z&quot;/&gt;&lt;path d=&quot;M7 9h10m-10 4h6&quot;/&gt;&lt;/svg&gt;대화형 편집&lt;/h3&gt;&lt;button class=&quot;flat&quot; id=&quot;clear&quot;&gt;대화 지우기&lt;/button&gt;&lt;/div&gt;
+   &lt;div id=&quot;log&quot; role=&quot;log&quot; aria-label=&quot;편집 대화&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
+   &lt;div id=&quot;examples&quot; class=&quot;examples&quot; aria-label=&quot;예시 요청 보내기&quot;&gt;&lt;/div&gt;
+   &lt;div class=&quot;inputwrap&quot;&gt;
+     &lt;textarea id=&quot;prompt&quot; aria-label=&quot;정보창 변경 요청&quot; maxlength=&quot;300&quot; rows=&quot;2&quot; placeholder=&quot;예: 최근 8시간 생산량을 꺾은선으로 보여줘&quot;&gt;&lt;/textarea&gt;
+     &lt;div class=&quot;compose&quot;&gt;&lt;small&gt;Enter 전송 · Shift + Enter 줄바꿈&lt;/small&gt;&lt;button class=&quot;primary&quot; id=&quot;send&quot; disabled&gt;전송 &lt;svg width=&quot;15&quot; height=&quot;15&quot; viewBox=&quot;0 0 20 20&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.8&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M10 17V3m-6 6 6-6 6 6&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;
+   &lt;/div&gt;
+ &lt;/section&gt;
 &lt;/div&gt;
+&lt;footer&gt;&lt;span&gt;오프라인 체험 · 한국어 규칙 기반&lt;/span&gt;&lt;div class=&quot;demo-controls&quot;&gt;&lt;label&gt;&lt;input id=&quot;offline&quot; type=&quot;checkbox&quot;&gt; AI 서버 중단 시험&lt;/label&gt;&lt;button id=&quot;advance&quot;&gt;10분 후 데이터 보기&lt;/button&gt;&lt;/div&gt;&lt;/footer&gt;
+&lt;details&gt;&lt;summary&gt;사용 가능한 지표와 대화 예시&lt;/summary&gt;
+&lt;p&gt;&lt;b&gt;지표&lt;/b&gt;　생산량, 양품 수량, 불량 수량, 불량률, 가동률, 모터 온도, 소비 전력량, 사이클 타임, 불량 유형을 표시합니다. 불량 유형은 표 또는 원형 차트로 볼 수 있습니다.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;조회&lt;/b&gt;　“오늘 생산량과 불량률만 보여줘” → “아래에 시간대별 생산량 그래프도 추가해 줘” → “그걸 꺾은선으로 바꿔줘”. 오늘, 어제, 이번 교대, 최근 10분~24시간을 지원합니다. 데이터는 10분마다 집계합니다.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;배치와 강조&lt;/b&gt;　“불량률을 맨 위에 크게” → “2%를 넘으면 빨간색으로” → “강조 해제”. “첫 번째 카드 삭제”, “순서 바꿔줘”, “실행 취소”, “기본 화면 복원”도 입력해 보세요.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;저장&lt;/b&gt;　편집 결과는 미리보기입니다. ‘내 화면에 저장’을 눌러야 이 브라우저에 구성이 남습니다. 대화와 생산 수치는 저장하지 않습니다.&lt;/p&gt;
+&lt;p&gt;설비 제어와 경보 변경은 지원하지 않습니다. 생산량은 구간 합계, 불량률은 전체 생산량 대비 불량 수량 비율, 온도·가동률·사이클 타임은 구간 평균입니다. 데이터와 시각은 시뮬레이션용입니다.&lt;/p&gt;
+&lt;/details&gt;
 &lt;script&gt;
-(() =&gt; {
-  const root = document.getElementById('twin-inline-kit');
-  const by = name =&gt; root.querySelector('#pk-' + name);
-  const choice = by('request'), off = by('off');
-  const qty = [78,105,93,119,81,124,112,97,125,86,108,118];
-  const defects = [[1,0,0],[0,1,0],[1,1,0],[0,0,1],[1,0,0],[1,0,1],[0,1,0],[2,0,1],[0,0,1],[2,1,0],[1,0,0],[0,1,1]];
-  const clock = i =&gt; String(13 + Math.floor(i/6)).padStart(2,'0') + ':' + String(i%6*10).padStart(2,'0');
-  const sum = xs =&gt; xs.reduce((a,b) =&gt; a+b,0);
-  const tile = (label,value,unit,blue=false) =&gt; '&lt;div class=&quot;number&quot;&gt;&lt;span class=&quot;label&quot;&gt;'+label+'&lt;/span&gt;&lt;div class=&quot;mainvalue'+(blue?' accent':'')+'&quot;&gt;'+value+'&lt;small&gt; '+unit+'&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;';
-  let saved = 'base', draft = '', step = 0;
-  function draw(message='',warn=false) {
-    const screen = draft || saved;
-    const values = qty.slice(step,step+6);
-    const bad = [0,1,2].map(k=&gt;sum(defects.slice(step,step+6).map(row=&gt;row[k])));
-    const total = sum(values), end=clock(step+6);
-    by('time').textContent='수집 정상　'+end;
-    by('heading').textContent=screen==='base'?'현재 교대 · 08:00부터':'최근 1시간 · '+clock(step)+' – '+end;
-    by('mode').textContent=draft?'미리보기':saved==='base'?'기본 화면':'내 화면';
-    let markup='';
-    if(screen==='base') {
-      markup='&lt;div class=&quot;numbers&quot;&gt;'+tile('누적 생산량',(3120+sum(qty.slice(0,step+6))).toLocaleString('ko-KR'),'개')+tile('생산 품목','A-120','')+'&lt;/div&gt;';
-    } else if(screen==='hour') {
-      markup='&lt;div class=&quot;numbers&quot;&gt;'+tile('불량률',(100*sum(bad)/total).toFixed(2),'%',true)+tile('생산량',total,'개')+'&lt;/div&gt;';
-      markup+='&lt;div class=&quot;label&quot; style=&quot;margin-top:12px&quot;&gt;10분별 생산량 (개) · 구간 시작 시각&lt;/div&gt;&lt;div class=&quot;bars&quot;&gt;';
-      markup+=values.map((n,i)=&gt;'&lt;div class=&quot;column&quot;&gt;&lt;span&gt;'+n+'&lt;/span&gt;&lt;i style=&quot;height:'+Math.round(n*.49)+'px&quot;&gt;&lt;/i&gt;&lt;span class=&quot;label&quot;&gt;'+clock(step+i)+'&lt;/span&gt;&lt;/div&gt;').join('')+'&lt;/div&gt;';
-    } else {
-      markup='&lt;div class=&quot;logrow&quot;&gt;&lt;b&gt;불량 유형&lt;/b&gt;&lt;b&gt;합계 '+sum(bad)+'개&lt;/b&gt;&lt;/div&gt;';
-      markup+=['밀봉 불량','라벨 누락','인쇄 불량'].map((name,i)=&gt;'&lt;div class=&quot;logrow&quot;&gt;&lt;span&gt;'+name+'&lt;/span&gt;&lt;span&gt;'+bad[i]+'개&lt;/span&gt;&lt;/div&gt;').join('');
-    }
-    by('content').innerHTML=markup;
-    by('preview').disabled=off.checked;
-    by('preview').hidden=!!draft;
-    by('save').hidden=by('cancel').hidden=!draft;
-    by('original').hidden=saved==='base'||!!draft;
-    by('update').disabled=step===6;
-    by('update').textContent=step===6?'마지막 예시 시각':'10분 후 데이터 보기';
-    choice.disabled=off.checked;
-    by('note').classList.toggle('warn',warn);
-    by('note').textContent=message || (off.checked?'AI 중단 · 기존 화면 조회 가능':draft?'적용 전 · 개인 화면만 변경':'선택한 설비의 정보창만 편집');
+(()=&gt;{
+'use strict';
+const $=id=&gt;document.getElementById(id), copy=obj=&gt;JSON.parse(JSON.stringify(obj)), serialize=JSON.stringify;
+const METRICS={
+ qty:[&quot;생산량&quot;,&quot;개&quot;,0],good:[&quot;양품 수량&quot;,&quot;개&quot;,0],bad:[&quot;불량 수량&quot;,&quot;개&quot;,0],rate:[&quot;불량률&quot;,&quot;%&quot;,2],
+ util:[&quot;가동률&quot;,&quot;%&quot;,1],temp:[&quot;모터 온도&quot;,&quot;℃&quot;,1],power:[&quot;소비 전력량&quot;,&quot;kWh&quot;,1],cycle:[&quot;사이클 타임&quot;,&quot;초&quot;,1],defects:[&quot;불량 유형&quot;,&quot;개&quot;,0]
+};
+const chartTypes={card:'카드',bar:'막대그래프',line:'꺾은선',table:'표',pie:'원형 차트'};
+const colors={red:['빨강','#bd263b','#fff1f3'],orange:['주황','#ad4c06','#fff6e9'],yellow:['노랑','#896300','#fff9cc'],green:['초록','#087555','#e3fbf2'],blue:['파랑','#1058cd','#ebf4ff'],purple:['보라','#7039ad','#f6efff']};
+const cmp={'≥':(a,b)=&gt;a&gt;=b,'&gt;':(a,b)=&gt;a&gt;b,'≤':(a,b)=&gt;a&lt;=b,'&lt;':(a,b)=&gt;a&lt;b,'=':(a,b)=&gt;a===b};
+const keys=Object.keys(METRICS), includes=(obj,k)=&gt;Object.hasOwn(obj,k);
+const fail=msg=&gt;{throw new Error(msg)};
+const widget=(m,v,p='today')=&gt;({m,v:v||(m==='defects'?'table':'card'),p,step:0,size:'normal',color:'',rule:null});
+const initial=()=&gt;[widget('qty'),widget('util'),widget('qty','bar',60)];
+let now=14*60, layout=initial(), saved=initial(), undo=[], active=0, savedBefore=false, persisted=false, waiting=null;
+let touched=false;
+const same=(a,b)=&gt;serialize(a)===serialize(b);
+function validated(s){
+ if(!Array.isArray(s)||!s.length||s.length&gt;8)fail('화면에는 1~8개 항목을 표시할 수 있어요.');
+ return s.map(w=&gt;{
+  if(!keys.includes(w.m)||!includes(chartTypes,w.v)||!['normal','large','small'].includes(w.size)||![0,10,20,30,60,120,180,240].includes(w.step))fail('지원하지 않는 설정입니다.');
+  if(w.m==='defects'?!['table','pie'].includes(w.v):w.v==='pie')fail('원형 차트는 불량 유형별 비중에 사용할 수 있어요. 예: 불량 유형을 원형으로 보여줘');
+  if(!['today','yesterday','shift'].includes(w.p)&amp;&amp;!(Number.isInteger(w.p)&amp;&amp;w.p&gt;=10&amp;&amp;w.p&lt;=1440&amp;&amp;w.p%10===0))fail('조회 기간은 10분 단위로 최대 24시간까지 가능합니다.');
+  if(w.color!==''&amp;&amp;!includes(colors,w.color))fail('지원하지 않는 색상입니다.');
+  let r=null;
+  if(w.rule){
+   let {op,n,c}=w.rule;
+   if(!includes(cmp,op)||!Number.isFinite(n)||!includes(colors,c))fail('강조 조건을 다시 입력해 주세요.');
+   r={op,n,c};
   }
-  function remember() {
-    const privateContent={saved,draft,step,offline:off.checked,choice:choice.value};
-    window.openai?.setWidgetState?.({modelContent:null,privateContent}).catch(()=&gt;{});
+  return {m:w.m,v:w.v,p:w.p,step:w.step,size:w.size,color:w.color,rule:r};
+ });
+}
+const pad=n=&gt;String(n).padStart(2,'0');
+const clock=m=&gt;pad(Math.floor((m%1440+1440)%1440/60))+':'+pad((m%60+60)%60);
+const duration=t=&gt;t%60===0?t/60+'시간':t+'분';
+function bounds(p){
+ const start=Math.floor(now/1440)*1440;
+ if(p==='today')return [start,now,'오늘'];
+ if(p==='yesterday')return [start-1440,start,'어제'];
+ if(p==='shift')return [Math.floor((now-480)/480)*480+480,now,'이번 교대'];
+ return [now-p,now,'최근 '+duration(p)];
+}
+const num=(v,m)=&gt;v==null?'—':v.toLocaleString('ko-KR',{maximumFractionDigits:METRICS[m][2],minimumFractionDigits:METRICS[m][2]});
+function sample(minute){
+ const n=minute/10+1440, wave=Math.sin(n*.48);
+ const qty=84+(n*19)%41+Math.round(12*wave);
+ const causes=[n%3,Number(n%5&lt;3),Number(n%4===0)+(n%11===0?4:0)+Number(n%5===0)];
+ const bad=causes[0]+causes[1]+causes[2];
+ return {qty,good:qty-bad,bad,util:81+(n*7)%19,temp:51+4*wave+n%6,power:2.4+(n*3)%7/10,cycle:600/qty,causes};
+}
+function aggregate(start,end,m){
+ const a=[];
+ for(let t=start;t&lt;end;t+=10)a.push(sample(t));
+ if(!a.length)return {val:null,causes:[0,0,0]};
+ const sum=k=&gt;a.reduce((val,row)=&gt;val+row[k],0);
+ const causes=[0,1,2].map(i=&gt;a.reduce((t,r)=&gt;t+r.causes[i],0));
+ let val=m==='rate'?sum('bad')*100/sum('qty'):m==='defects'?sum('bad'):sum(m);
+ if(['temp','cycle','util'].includes(m))val/=a.length;
+ return {val:+val.toFixed(METRICS[m][2]),causes};
+}
+function calc(w){
+ const [start,end,name]=bounds(w.p);
+ const step=w.step||((end-start)&gt;720?120:end-start&gt;180?60:end-start&gt;120?30:10);
+ const series=[];
+ if(w.v!=='card'&amp;&amp;w.m!=='defects')for(let t=start;t&lt;end;t+=step)series.push({t:clock(t),v:aggregate(t,Math.min(t+step,end),w.m).val});
+ return {...aggregate(start,end,w.m),name,span:clock(start)+'–'+(w.p==='yesterday'?'24:00':clock(end)),step,series};
+}
+function plot(w,a){
+ const line=w.v==='line', W=356,H=w.size==='large'?166:w.size==='small'?99:126;
+ const ceiling=Math.max(1,...a.map(d=&gt;d.v)),n=a.length,space=(W-28)/n;
+ const xx=i=&gt;14+(i+.5)*space,yy=v=&gt;H-23-(H-48)*v/ceiling;
+ let lines='',marks='',labels='',paths=[];
+ for(let b=0;b&lt;3;b++)lines+='&lt;path d=&quot;M12 '+yy(ceiling*b/2)+'H344&quot; stroke=&quot;#cddbec&quot; stroke-dasharray=&quot;3 3&quot; /&gt;';
+ a.forEach(({v,t},i)=&gt;{
+   let x=xx(i),y=yy(v),bw=Math.min(space*.65,37);
+   let tag='&lt;title&gt;'+t+' · '+num(v,w.m)+' '+METRICS[w.m][1]+'&lt;/title&gt;';
+   if(line){paths.push(x+','+y);marks+='&lt;circle cx=&quot;'+x+'&quot; cy=&quot;'+y+'&quot; r=&quot;'+(n&gt;30?1.5:3.2)+'&quot; fill=&quot;currentColor&quot;&gt;'+tag+'&lt;/circle&gt;'}
+   else marks+='&lt;rect x=&quot;'+(x-bw/2)+'&quot; y=&quot;'+y+'&quot; width=&quot;'+bw+'&quot; height=&quot;'+Math.max(.6,H-23-y)+'&quot; rx=&quot;'+Math.min(3,bw/4)+'&quot; fill=&quot;currentColor&quot; opacity=&quot;'+(i===n-1?1:.76)+'&quot;&gt;'+tag+'&lt;/rect&gt;';
+   if(n&lt;=6||i%Math.ceil(n/5)===0&amp;&amp;i&lt;n-Math.ceil(n/7)||i===n-1){
+    x=Math.min(336,Math.max(20,x));
+    labels+='&lt;text x=&quot;'+x+'&quot; y=&quot;'+(H-5)+'&quot; font-size=&quot;11.3&quot; text-anchor=&quot;middle&quot;&gt;'+t+'&lt;/text&gt;';
+    if(n&lt;=6||i===n-1||i===0)labels+='&lt;text x=&quot;'+x+'&quot; y=&quot;'+(y-8)+'&quot; text-anchor=&quot;middle&quot; font-size=&quot;11.5&quot;&gt;'+num(v,w.m)+'&lt;/text&gt;'
+   }
+ });
+ return '&lt;div class=&quot;chartbox&quot;&gt;&lt;svg role=&quot;img&quot; aria-label=&quot;'+METRICS[w.m][0]+' '+chartTypes[w.v]+'&quot; viewBox=&quot;0 0 '+W+' '+H+'&quot;&gt;'+lines+(line?'&lt;polyline fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.3&quot; stroke-linejoin=&quot;round&quot; points=&quot;'+paths.join(' ')+'&quot;/&gt;':'')+marks+labels+'&lt;/svg&gt;&lt;/div&gt;';
+}
+function tile(w,i){
+ const d=calc(w),[label,unit]=METRICS[w.m],rule=w.rule;
+ const hit=rule&amp;&amp;d.val!==null&amp;&amp;cmp[rule.op](d.val,rule.n);
+ const col=hit?rule.c:w.color;
+ const style=col?'--tone:'+colors[col][1]+';--wash:'+colors[col][2]:'';
+ const kind=w.v, span=kind==='card'||w.m==='defects'?'':' · '+duration(d.step)+' 간격';
+ const big=w.size==='large';
+ let content='&lt;div class=&quot;value&quot;&gt;&lt;b&gt;'+num(d.val,w.m)+'&lt;/b&gt;&lt;span&gt;'+unit+'&lt;/span&gt;&lt;/div&gt;';
+ if(d.val===null)content='&lt;p class=&quot;tip&quot;&gt;집계 대기 중&lt;/p&gt;';
+ else if(kind==='bar'||kind==='line')content=plot(w,d.series);
+ else if(kind==='table'){
+   const causes=w.m==='defects', rows=causes?d.causes.map((v,i)=&gt;({t:['밀봉 불량','라벨 누락','인쇄 불량'][i],v})):d.series;
+   content='&lt;div class=&quot;tablebox&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;'+(causes?'유형':'구간 시작')+'&lt;/th&gt;&lt;th&gt;'+label+' ('+unit+')&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;'+rows.map(r=&gt;'&lt;tr&gt;&lt;td&gt;'+r.t+'&lt;/td&gt;&lt;td&gt;'+num(r.v,w.m)+'&lt;/td&gt;&lt;/tr&gt;').join('')+'&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;';
+ }else if(kind==='pie'){
+   let stops=[],at=0;
+   const legend=d.causes.map((v,j)=&gt;{
+     let c=['#1e64de','#13a798','#e49a37'][j],end=at+(d.val?v/d.val*100:0);
+     stops.push(c+' '+at+'% '+end+'%');at=end;
+     return '&lt;div class=&quot;line&quot;&gt;&lt;span&gt;&lt;i style=&quot;background:'+c+'&quot;&gt;&lt;/i&gt;'+['밀봉','라벨','인쇄'][j]+'&lt;/span&gt;&lt;b&gt;'+v+'개&lt;/b&gt;&lt;/div&gt;';
+   }).join('');
+   content='&lt;div class=&quot;pie&quot;&gt;&lt;div class=&quot;donut&quot; style=&quot;background:'+(d.val?'conic-gradient('+stops.join(',')+')':'#ddd')+'&quot;&gt;&lt;b&gt;'+d.val+'개&lt;/b&gt;&lt;/div&gt;&lt;div class=&quot;legend&quot;&gt;'+legend+'&lt;/div&gt;&lt;/div&gt;';
+ }
+ const note=rule?'&lt;div class=&quot;rule&quot;&gt;'+(hit?'● 조건 충족 · ':'')+'기간 값 '+rule.op+' '+rule.n+unit+' → '+colors[rule.c][0]+'&lt;/div&gt;':'';
+ return '&lt;section class=&quot;tile '+(big||kind!=='card'?'wide ':'')+(big?'big ':w.size==='small'?'small ':'')+(hit?'hit ':'')+(col?'tint ':'')+(active===i&amp;&amp;touched?'cursor':'')+'&quot; style=&quot;'+style+'&quot;&gt;&lt;div class=&quot;tile-head&quot;&gt;&lt;span&gt;'+label+(kind!=='card'?' · '+chartTypes[kind]+' ('+unit+')':'')+'&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;remove&quot; aria-label=&quot;'+label+' '+chartTypes[kind]+' 삭제&quot; data-remove=&quot;'+i+'&quot;&gt;×&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;tile-period&quot;&gt;'+d.name+' '+d.span+span+'&lt;/div&gt;'+content+note+'&lt;/section&gt;';
+}
+
+
+const patterns=[
+ ['defects',/불량(?:품)?(?:원인|유형|종류|항목|사유|분류|내역|코드|분포)|유형별불량|불량별|불량항목|불량구성비|불량top/],
+ ['rate',/불량(률|율|비율|퍼센트)|부적합률|하자율|reject_?rate/],
+ ['bad',/불량(?:품)?(?:수량|개수|수|건수|량)|불량품|불량개수|불량건/],
+ ['good',/양품(?:수량|개수|수|건수|량)?|정상품|정상생산량/],
+ ['qty',/생산(?:한)?(?:수량|량|개수|실적|건수|현황|수|추이)|몇개(?:나)?(?:생산|만들)|production|생산|실적/],
+ ['util',/가동(?:률|율)|운전율|가동비율|가동비/],
+ ['temp',/온도|temperature/],['power',/전력|전기(?:량|사용)|에너지(?:량|사용)|kwh/],
+ ['cycle',/사이클(?:타임|시간)?|cycle_?time|생산주기/]
+];
+function metricList(s){
+ const found=[];
+ let blank=s;
+ for(let [m,re] of patterns){
+   let matched=false;
+   blank=blank.replace(new RegExp(re,'g'),(v,...args)=&gt;{
+     if(!matched)found.push({m,i:args.at(-2)});
+     matched=true;
+     return '_'.repeat(v.length);
+   });
+ }
+ return found.sort((a,b)=&gt;a.i-b.i).map(d=&gt;d.m);
+}
+const palettes={red:/빨[간강갛]|적색|붉|레드|빨게|빨그/,green:/초록|녹색|그린/,blue:/파[란랑랗]|청색|블루/,orange:/주황|오렌지/,purple:/보라|퍼플/,yellow:/노[란랑랗]|옐로/};
+const colorIn=s=&gt;Object.keys(palettes).find(k=&gt;palettes[k].test(s));
+const types=s=&gt;/도넛|파이차트|원형|파이그래프/.test(s)?'pie':/꺾은|라인(?:차트|그래프)?|선형|추세선|선(?:차트|그래프)|곡선/.test(s)?'line':/막대|바차트|히스토그램/.test(s)?'bar':/테이블|목록|리스트|표(?:로|형태|형식|만|도|를|추가|$)|표를|표형/.test(s)?'table':/카드|숫자|수치|지표만/.test(s)?'card':/그래프|차트|추이|추세|트렌드|변화/.test(s)?'bar':null;
+const clean=input=&gt;input.normalize('NFKC').toLowerCase().replace(/\s+/g,'').replace(/[!?。]+$/g,'').replace(/한시간|일시간/g,'1시간').replace(/두시간/g,'2시간').replace(/세시간/g,'3시간').replace(/여덟시간/g,'8시간').replace(/하루/g,'24시간').replace(/반시간/g,'30분');
+function periodArgs(s){
+ if(/이번주|지난주|한달|개월|며칠|일주일|그제|그저께|지난달|이번달|내일|지난교대|\d+일|\d+시(?!간)|[0-9]:\d\d|분기|교대별|월별|실시간|초단위|일별/.test(s))fail('오늘, 어제, 이번 교대 또는 최근 10분~24시간으로 요청해 주세요. 이 체험은 10분 단위의 모의 집계를 사용합니다.');
+ const pList=[],stepList=[];
+ s=s.replace(/(\d+)(시간|분)(?:씩|간격|단위|마다|별)/g,(_,n,u)=&gt;{stepList.push(+n*(u==='시간'?60:1));return ''});
+ if(/매시간|시간대별|시간별|시간단위|시간간격/.test(s))stepList.push(60);
+ if(/오늘|금일|당일/.test(s))pList.push('today');
+ if(/어제|전일/.test(s))pList.push('yesterday');
+ if(/교대/.test(s))pList.push('shift');
+ for(let m of s.matchAll(/(\d+)(시간|분)(?!전|뒤|후)/g))pList.push(+m[1]*(m[2]==='시간'?60:1));
+ if(/(\d+)(?:시간|분)(전|뒤|후)/.test(s)||pList.length&gt;1||stepList.length&gt;1)fail('기간은 한 번에 하나씩 지정해 주세요. 예: 최근 8시간을 30분 단위로 보여줘');
+ if(stepList.length&amp;&amp;![10,20,30,60,120,180,240].includes(stepList[0]))fail('집계 간격은 10분, 20분, 30분 또는 1~4시간 중에서 선택해 주세요.');
+ return [pList[0],stepList[0]];
+}
+function condition(s){
+ let r=s.match(/(-?\d+(?:\.\d+)?)(%|퍼센트|프로|개|ea|도|°c|℃|kwh|초)?(?:를|을|가|이|보다)?(이상|이하|초과|미만|넘|높|크면|낮|작|떨어|밑|같|되면)/);
+ if(r)return {n:+r[1],unit:r[2],op:/이상/.test(r[3])?'≥':/이하/.test(r[3])?'≤':/초과|넘|높|크면/.test(r[3])?'&gt;':/같|되면/.test(r[3])?'=':'&lt;'};
+ r=s.match(/(&gt;=|&lt;=|≥|≤|&gt;|&lt;|=)(-?\d+(?:\.\d+)?)(%|퍼센트|프로|개|ea|도|°c|℃|kwh|초)?/);
+ if(r)return {n:+r[2],unit:r[3],op:r[1]==='&gt;='?'≥':r[1]==='&lt;='?'≤':r[1]};
+ return null;
+}
+
+
+function edit(s,base,focus){
+ let list=copy(base);
+ const [period,step]=periodArgs(s);
+ const metrics=metricList(s);
+ const cond=condition(s), clearRule=/(?:강조|조건|색상|색깔|색|임계값)(?:을|를)?(?:해제|제거|삭제|취소|초기화|없애|빼|원래)/.test(s);
+ const del=!clearRule&amp;&amp;/없애|삭제|지워|지우|빼|제거|숨겨|제외|빼줘/.test(s);
+ const add=/추가|하나더|붙여|넣어|더보여|도보여|함께|같이|도넣/.test(s);
+ const only=/(?:만보|만남|만표시|만띄|만그|만나타|만$|만볼|만배치|만구성|만유지|만만들|만바|만깔|만두|만보고|만보여|만넣|만정리|만해|말고|대체)/.test(s);
+ const top=/제일위|맨위|최상단|첫(?:번)?째로|상단|앞으로|(?&lt;!단)위로|위에|최우선|우선|먼저/.test(s);
+ const bottom=/아래|하단|맨밑|맨끝|뒤로|마지막으로|밑에/.test(s);
+ const size=/크게|확대|키워|넓게|크기늘|큰카드|두칸|더크|한줄로/.test(s)?'large':/작게|줄여|축소|좁게|작은카드|한칸/.test(s)?'small':/보통크기|기본크기|원래크기/.test(s)?'normal':null;
+ const reverse=/순서(?:를)?(?:바|뒤|반)|자리(?:를)?바|역순/.test(s);
+ const c=colorIn(s);
+ const type=types(s.replace(/(첫|두|세|네|\d+)번째(카드|위젯)/g,'').replace(/^.*(?:대신|말고)/,''));
+ const ord=s.match(/(첫|두|세|네|다섯|여섯|일곱|여덟|\d+)(?:번째|번(?!째))/);
+ let ix=ord?(/^\d/.test(ord[1])?+ord[1]-1:['첫','두','세','네','다섯','여섯','일곱','여덟'].indexOf(ord[1])):null;
+ if(!ord&amp;&amp;/마지막(?!으로)|맨끝에있는|맨아래(에?있는)?|맨밑(에?있는)?/.test(s)&amp;&amp;del)ix=list.length-1;
+ if(!ord&amp;&amp;/맨위|첫째/.test(s)&amp;&amp;del)ix=0;
+ const all=/전부|다같이|모든|전체|다바꿔/.test(s);
+ if(/비교|대비|차이|순위|예측|원인분석|분석해|왜|최댓값|최솟값|최대값|최소값|최고|최저|누적그래프|누적합/.test(s))fail('비교·원인 분석은 아직 지원하지 않아요. 한 기간의 수치나 그래프를 요청해 주세요.');
+ if(!clearRule&amp;&amp;!cond&amp;&amp;/이상|이하|미만|초과|넘으면|높으면|낮으면|강조조건|%|임계값|[&lt;&gt;]/.test(s)) fail('강조 기준과 방향을 함께 알려주세요. 예: 불량률이 2%를 넘으면 빨간색으로');
+ if(!metrics.length&amp;&amp;!all&amp;&amp;ix===null&amp;&amp;!reverse&amp;&amp;!/그거|그걸|이거|이걸|방금|이것|이항목|그항목|바꿔|변경|해줘|으로$/.test(s)&amp;&amp;!del&amp;&amp;!top&amp;&amp;!bottom&amp;&amp;!size&amp;&amp;!cond&amp;&amp;!clearRule&amp;&amp;!c&amp;&amp;period===undefined&amp;&amp;!step&amp;&amp;!type)fail('원하는 지표를 입력해 주세요. 예: 오늘 생산량, 불량률, 가동률을 보여줘');
+ if(!metrics.length&amp;&amp;ix===null&amp;&amp;!reverse&amp;&amp;!del&amp;&amp;!top&amp;&amp;!bottom&amp;&amp;!size&amp;&amp;!cond&amp;&amp;!clearRule&amp;&amp;!c&amp;&amp;period===undefined&amp;&amp;!step&amp;&amp;!type)fail('어떤 지표를 어떻게 바꿀까요? 예: 불량률을 크게, 생산량은 그래프로 보여줘');
+ if(!metrics.length&amp;&amp;!del&amp;&amp;!cond&amp;&amp;!size&amp;&amp;!top&amp;&amp;!bottom&amp;&amp;!clearRule&amp;&amp;!reverse&amp;&amp;!c&amp;&amp;period===undefined&amp;&amp;!step&amp;&amp;type&amp;&amp;!/그거|그걸|이거|이걸|방금|이것|이항목|그항목|바꿔|전환|변경|대신|말고|으로$|로$|차트$|그래프$|^표$/.test(s)&amp;&amp;ix===null)fail('어떤 지표를 표시할까요? 예: 생산량을 막대그래프로 보여줘');
+ if(!metrics.length&amp;&amp;ix===null&amp;&amp;!reverse&amp;&amp;!all&amp;&amp;!del&amp;&amp;!cond&amp;&amp;!clearRule&amp;&amp;!type&amp;&amp;!step&amp;&amp;!size&amp;&amp;!top&amp;&amp;!bottom&amp;&amp;!c&amp;&amp;period!==undefined&amp;&amp;!/기간|그거|그걸|이거|방금|기준|바꿔|^((최근|지난)?\d+(시간|분)|오늘|어제|이번교대)(으?로|만)?(해줘|보여줘)?$/.test(s))fail('조회할 지표를 알려주세요. 예: 오늘 생산량을 보여줘');
+ if(!metrics.length&amp;&amp;reverse){list.reverse();return {list,focus:list.length-1-focus,desc:'표시 순서를 뒤집었습니다.'}}
+ if(ix!==null&amp;&amp;(!Number.isInteger(ix)||ix&lt;0||ix&gt;=list.length))fail('해당 순서에 표시된 항목이 없습니다.');
+ let chosen=[];
+ const isChart=w=&gt;['line','bar'].includes(w.v);
+ const pick=(m)=&gt;{
+   const matches=list.filter(w=&gt;w.m===m);
+   if(!matches.length)return;
+   if(type&amp;&amp;matches.find(w=&gt;w.v===type))return matches.find(w=&gt;w.v===type);
+   if((step||type&amp;&amp;['line','bar'].includes(type))&amp;&amp;matches.find(isChart))return matches.find(isChart);
+   if(!type&amp;&amp;!step&amp;&amp;!del&amp;&amp;!/그거|방금|그래프|차트|표를/.test(s)&amp;&amp;matches.find(w=&gt;w.v==='card'))return matches.find(w=&gt;w.v==='card');
+   return matches.includes(list[focus])&amp;&amp;!add&amp;&amp;metrics.length===1?list[focus]:matches[0];
+ };
+ if(metrics.length){
+  for(const m of metrics){
+   let w=pick(m);
+   if(del&amp;&amp;type&amp;&amp;w?.v!==type&amp;&amp;!(type==='bar'&amp;&amp;isChart(w||{})&amp;&amp;!/막대/.test(s)))fail('그 표시 방식의 항목이 없습니다.');
+   if(only&amp;&amp;!type&amp;&amp;!step&amp;&amp;!del&amp;&amp;m!=='defects'&amp;&amp;w&amp;&amp;w.v!=='card'){w=widget(m,'card',w.p);list.push(w)}
+   if(del&amp;&amp;!w)fail(METRICS[m][0]+' 항목이 없습니다.');
+   const want=type||(step?'bar':null);
+   if(w&amp;&amp;add&amp;&amp;period===undefined&amp;&amp;want&amp;&amp;step&amp;&amp;w.v===want){w.p=list.find(a=&gt;a.m===m&amp;&amp;a.v==='card')?.p??w.p}
+   const distinct=w&amp;&amp;add&amp;&amp;((want&amp;&amp;w.v!==want)||(period!==undefined&amp;&amp;period!==w.p));
+   if(!w||distinct){
+     if(clearRule)fail('강조를 해제할 항목이 없습니다.');
+     w=widget(m,want,period??w?.p??list[focus]?.p??'today');
+     list.push(w);
+   }
+   chosen.push(w)
   }
-  function restore(snapshot) {
-    const s=snapshot?.privateContent||{};
-    saved=['hour','quality'].includes(s.saved)?s.saved:'base';
-    step=Number.isInteger(s.step)&amp;&amp;s.step&gt;=0&amp;&amp;s.step&lt;=6?s.step:0;
-    choice.value=['hour','quality','locked'].includes(s.choice)?s.choice:'hour';
-    off.checked=s.offline===true;
-    draft=!off.checked&amp;&amp;s.draft===choice.value&amp;&amp;choice.value!=='locked'?s.draft:'';
-    draw();
+ }else if(ix!==null)chosen=[list[ix]];
+ else if(all)chosen=list.slice();
+ else{
+   let target=list[focus]||list[0];
+   if(/그래프|차트/.test(s)&amp;&amp;!add&amp;&amp;!/그거|이거|그걸|이걸/.test(s)){
+     if(del){target=list.find(w=&gt;isChart(w)||w.v==='pie');if(!target)fail('삭제할 그래프가 없습니다.')}
+     else if((!type||type==='bar')&amp;&amp;list.some(isChart)&amp;&amp;!/(막대|바차트|막대형)/.test(s))target=list.find(isChart);
+   }
+   if(del&amp;&amp;type&amp;&amp;(!/그래프|차트/.test(s)||type==='pie'||type==='line'||/막대/.test(s))){
+      target=list.find(w=&gt;w.v===type);
+      if(!target)fail('해당 표시 방식의 항목이 없습니다.');
+   }
+   if(add&amp;&amp;(type||step)){
+     let m=type==='pie'?'defects':target.m;
+     if((step||/시간대별/.test(s))&amp;&amp;list.some(w=&gt;w.m==='qty'))m='qty';
+     target=widget(m,type||'bar',period??target.p);
+     list.push(target);
+   }
+   chosen=[target];
+ }
+ if(del){
+  let rest=list.filter(w=&gt;!chosen.includes(w));
+  return {list:validated(rest),focus:0,desc:chosen.map(w=&gt;METRICS[w.m][0]).join(', ')+' 항목을 제거했습니다.'};
+ }
+ for(const w of chosen){
+   if(period!==undefined)w.p=period;
+   if(step)w.step=step;
+   if(type&amp;&amp;!(w.m==='defects'&amp;&amp;type==='bar'&amp;&amp;!/막대/.test(s)))w.v=type;
+   else if(step&amp;&amp;w.v==='card')w.v='bar';
+   if(size)w.size=size;
+   if(clearRule){w.rule=null;w.color=''}
+   else if(cond){
+     let u=cond.unit;
+     if(u&amp;&amp;METRICS[w.m][1]!==(/%|퍼센트|프로/.test(u)?'%':/도|°c|℃/.test(u)?'℃':/개|ea/.test(u)?'개':u==='kwh'?'kWh':u))fail('기준 단위가 맞지 않아요. '+METRICS[w.m][0]+' 단위는 '+METRICS[w.m][1]+'입니다.');
+     w.rule={op:cond.op,n:cond.n,c:c||w.rule?.c||'red'};w.color='';
+   }else if(c){
+     if(w.rule)w.rule.c=c;else w.color=c
+   }
+ }
+ if(only||metrics.length&gt;=2&amp;&amp;!add&amp;&amp;!top&amp;&amp;!bottom&amp;&amp;!reverse&amp;&amp;!size&amp;&amp;!cond&amp;&amp;!clearRule&amp;&amp;!c)list=chosen;
+ else if(top||bottom){
+   let rest=list.filter(w=&gt;!chosen.includes(w));
+   list=top?[...chosen,...rest]:[...rest,...chosen];
+ }else if(reverse&amp;&amp;chosen.length===2){
+   const a=list.indexOf(chosen[0]),b=list.indexOf(chosen[1]);
+   [list[a],list[b]]=[list[b],list[a]];
+ }else if(metrics.length&gt;1&amp;&amp;!add){
+   list=[...chosen,...list.filter(w=&gt;!chosen.includes(w))];
+ }
+ let last=chosen.at(-1);
+ const focusOut=list.indexOf(last);
+ const names=chosen.map(w=&gt;METRICS[w.m][0]+' '+chartTypes[w.v]).join(', ');
+ const desc=names+' · '+bounds(last.p)[2]+
+     (step?' · '+duration(step)+' 간격':'')+(top?' · 맨 위':bottom?' · 맨 아래':'')+
+     (size==='large'?' · 크게':size==='small'?' · 작게':'')+
+     (cond?' · '+cond.op+' '+cond.n+METRICS[last.m][1]+'일 때 '+colors[last.rule.c][0]:'')+
+     (clearRule?' · 강조 해제':c&amp;&amp;!cond?' · '+colors[c][0]:'');
+ return {list:validated(list),focus:focusOut,desc};
+}
+
+
+function tell(msg,who=''){
+ let element=document.createElement('div');
+ element.className='bubble '+who;
+ element.textContent=msg;
+ $('log').append(element);
+ if($('log').childElementCount&gt;70)$('log').firstElementChild.remove();
+ $('log').scrollTop=$('log').scrollHeight;
+}
+function welcome(){
+ tell('원하는 정보를 입력해 보세요. “오늘 생산량과 불량률만 보여줘”라고 한 뒤, “아래에 시간대별 생산량 그래프도 추가해줘”처럼 이어서 바꿀 수 있어요.');
+}
+function status(){
+ const dirty=!same(saved,layout);
+ $('undo').disabled=!undo.length;
+ $('save').disabled=!dirty&amp;&amp;savedBefore;
+ $('discard').hidden=!dirty;
+ $('badge').textContent=dirty?'변경 미리보기':savedBefore?'내 화면':'기본 화면';
+ $('badge').classList.toggle('changed',dirty);
+ $('savedStatus').textContent=dirty?'저장 전 · 이어서 편집 가능':savedBefore?(persisted?'이 브라우저에 저장됨':'현재 페이지에서만 유지됨'):'개인 설정은 이 브라우저에서만 유지됩니다.';
+ $('clock').textContent=clock(now)+' 기준';
+ $('send').disabled=$('offline').checked||!$('prompt').value.trim();
+ $('prompt').disabled=$('offline').checked;
+ for(const btn of $('examples').children)btn.disabled=$('offline').checked;
+}
+function paint(){
+ $('tiles').innerHTML=layout.map(tile).join('');
+ const el=$('tiles').children[active],box=$('tiles');
+ if(el){
+  const r=el.getBoundingClientRect(),b=box.getBoundingClientRect();
+  if(r.top&lt;b.top)box.scrollTop+=r.top-b.top-3;
+  else if(r.bottom&gt;b.bottom)box.scrollTop+=r.bottom-b.bottom+4;
+ }
+ status();
+}
+function change(s){
+ const next=validated(s.list);
+ if(!same(next,layout)){
+   undo.push({list:layout,focus:active});
+   if(undo.length&gt;25)undo.shift();
+ }
+ layout=next;active=s.focus;touched=true;waiting=null;paint();
+ if(s.desc)tell(s.desc);
+}
+function restore(){
+ if(!undo.length)return tell('되돌릴 편집이 없습니다.');
+ const previous=undo.pop();
+ layout=previous.list;active=previous.focus;touched=true;waiting=null;paint();tell('직전 편집을 되돌렸습니다.');
+}
+function defaults(){
+ change({list:initial(),focus:0,desc:'기본 화면을 불러왔습니다. 다음에 열 때도 이 구성을 쓰려면 저장해 주세요.'});
+}
+function discard(){
+ change({list:saved,focus:0,desc:savedBefore?'저장한 구성으로 돌아왔습니다.':'기본 구성으로 돌아왔습니다.'});
+}
+function save(){
+ saved=copy(layout);savedBefore=true;touched=true;persisted=false;waiting=null;
+ status();
+ parent.postMessage({id:'twin-config-save',value:serialize(saved)},'*');
+}
+
+
+function run(text){
+ if(!text.trim()||$('offline').checked)return;
+ tell(text.trim(),'mine');$('prompt').value='';status();touched=true;
+ let s=clean(text).replace(/^(오늘|어제|이번교대)실적(만)?(을|을보여줘|보여줘|알려줘)?$/,'$1생산량과불량률만보여줘');
+ try{
+  if(/^(네|예|응|좋아|확인|그래|저장|적용|저장해줘|저장하기|내화면에저장|저장해주세요|저장해|이대로저장해줘|내화면에적용|적용해줘)$/.test(s)){
+    if(waiting==='save')return save();
+    if(/저장|적용/.test(s))return requestSave();
+    return tell('수정할 지표와 표시 방식을 알려주세요. 예: 생산량을 꺾은선으로 보여줘');
   }
-  by('preview').onclick=()=&gt;{
-    if(off.checked) return;
-    if(choice.value==='locked') {draw('변경 거부 · 중요 경보는 항상 표시됩니다.',true);return}
-    draft=choice.value;
-    draw();
-    remember();
-  };
-  by('save').onclick=()=&gt;{
-    if(!draft) return;
-    saved=draft;draft='';draw('개인 화면 적용 완료 · 공용 화면은 유지됩니다.');remember();
-  };
-  by('cancel').onclick=()=&gt;{draft='';draw();remember()};
-  by('original').onclick=()=&gt;{saved='base';draft='';draw('기본 화면 복원 완료');remember()};
-  choice.onchange=off.onchange=()=&gt;{draft='';draw();remember()};
-  by('update').onclick=()=&gt;{
-    step=Math.min(6,step+1);
-    draw(off.checked?'AI 중단 중 · 조회 API로 수치 갱신 완료':'조회 API로 수치 갱신 완료 · AI 호출 없음');
-    remember();
-  };
-  restore(window.openai?.widgetState);
-  window.addEventListener('openai:set_globals',event=&gt;{
-    const globals=event.detail?.globals;
-    if(globals&amp;&amp;'widgetState' in globals)restore(globals.widgetState);
-  });
+  if(/^(아니|아니요|아냐|괜찮아|취소)$/.test(s)&amp;&amp;waiting){waiting=null;return tell('요청을 취소했습니다. 현재 미리보기는 유지됩니다.')}
+  if(/경보|알람|알림|제어|기동|정지|시동|가동해|가동시켜|장비꺼|멈춰|명령실행|끄기|설비꺼|안전|비상|해킹|스크립트|sql|https?:|[&lt;&gt;][a-z]/i.test(s))fail('고정 경보와 설비 제어는 변경할 수 없어요. 조회용 정보창만 편집할 수 있습니다.');
+  if(/습도|기압|압력|전압|전류|진동|매출|매입|비용|원가|재고|속도|전기료|작업자|주문|출하|목표|다른설비|다른라인|다른공장|날씨|oee|효율|co2|배출|예지|고장|품목|원자재|검사량|계획|가동시간|비가동|중단시간|양품률|양품율|수율|\d+호기|pk-?(?!03\b)\d+|레이더차트|산점도|히트맵|3d/.test(s))fail('PK-03에 등록된 모의 지표와 표시 방식만 쓸 수 있습니다. “도움말”로 목록을 확인해 보세요.');
+  if(/도움|무엇|어떤.*(있|가능)|뭐.*(있|가능)|메뉴|지원.*(항목|지표)|가능한|사용법/.test(s)){
+   waiting=null;
+   return tell('생산량, 양품 수량, 불량 수량, 불량률, 가동률, 온도, 전력량, 사이클 타임, 불량 유형을 볼 수 있어요. 카드·막대·꺾은선·표로 바꾸거나 불량 유형을 원형 차트로 볼 수 있어요. “불량률을 2% 초과 시 빨간색으로”처럼 조건도 지정해 보세요.');
+  }
+  if(/실행취소|되돌|되감|이전으로|한단계뒤|취소해|^취소$|^원래대로$|^undo$/.test(s))return restore();
+  if(/기본(?:값|화면|보기|구성)|초기화|처음으로|^리셋/.test(s)&amp;&amp;!/(조건|강조|색상)/.test(s))return defaults();
+  if(/변경취소|저장된화면|저장한화면|저장한구성|저장된구성/.test(s))return discard();
+  const wantsSave=/(저장|적용)/.test(s)&amp;&amp;!/저장하지|저장하지마|저장말고/.test(s);
+  if(wantsSave&amp;&amp;!metricList(s).length&amp;&amp;!types(s)&amp;&amp;!condition(s)&amp;&amp;!/(크게|작게|위로|아래|기간|오늘|어제|시간|분간)/.test(s))return requestSave();
+  if(/(저장|적용)하지마|지우지마|삭제하지|바꾸지마|제거하지|말아줘/.test(s))fail('현재 구성을 그대로 유지했습니다.');
+  if(waiting&amp;&amp;typeof waiting==='object'&amp;&amp;metricList(s).length)s+=waiting.s;
+  waiting=null;
+  if(!metricList(s).length&amp;&amp;/^(막대|라인|꺾은선|원형)?(그래프|차트|표|카드)(를|을)?(하나)?(추가|만들|보여|그려|띄워)/.test(s)){
+    waiting={s:s.replace(/만들|보여|그려|띄워/,'추가')};
+    return tell('어떤 지표를 쓸까요? 생산량, 불량률, 가동률처럼 지표 이름을 보내주세요.');
+  }
+  if(/(전부|모두|전체|다)(보여|표시)/.test(s)&amp;&amp;!metricList(s).length)fail('한 화면에는 8개까지 배치할 수 있어요. 원하는 지표를 몇 가지 골라 입력해 주세요.');
+  s=s.replace(/(불량률|불량율)(?:과|와|그리고|,)(?=\d+분(?:별|단위|간격)생산량)/,'$1카드,').replace(/카드,(\d+분(?:별|단위|간격))생산량/,'카드,생산량$1');
+  const clauses=s.replace(/(추가|삭제|제거|크게|작게|표시|배치|변경)하?고(?=생산|불량|가동|온도|모터|소비|전력|오늘|어제|이번|최근|아래|위에)/g,'$1,').split(/(?:[,:;，]|그리고|하고|바꾸고|보여주고|해주고|추가하고|넣고|배치하고|크게하고|로하고)(?=(?:오늘|어제|최근|이번|생산|가동|양품|불량|온도|모터|전력|사이클|소비|아래에|위에))/);
+  const parts=clauses.length&gt;1&amp;&amp;clauses.slice(0,-1).every(x=&gt;types(x)||colorIn(x)||/크게|작게|위로|추가|제거|삭제|단위|간격|맨위|상단|만$/.test(x))?clauses:[s];
+  let result={list:layout,focus:active},descriptions=[];
+  const ownParts=parts.length&gt;1&amp;&amp;parts.every(p=&gt;metricList(p).length===1&amp;&amp;types(p))&amp;&amp;!/추가|삭제|변경|제거|크게|작게|지워|빼|위로|맨위|위에|아래|색|초과/.test(s);
+  if(ownParts)result.list=[];
+  const inherited=parts.length&gt;1?parts[0].match(/(오늘|금일|어제|전일|이번교대|(?:최근|지난)\d+(?:시간|분))/)?.[0]:null;
+  for(let part of parts){
+    if(inherited&amp;&amp;part!==parts[0]&amp;&amp;periodArgs(part)[0]===undefined)part=inherited+part;
+    result=edit(ownParts?part+'추가':part,result.list,result.focus);
+    descriptions.push(result.desc);
+  }
+  change({...result,desc:descriptions.join('\n')});
+  if(wantsSave)requestSave()
+ }catch(e){
+  waiting=null;
+  tell(e.message||'요청을 확인해 주세요.','error')
+ }
+}
+function requestSave(){
+ waiting='save';
+ tell('지금 미리보기를 저장할까요? “네”라고 답하거나 ‘내 화면에 저장’을 누르면 됩니다.');
+}
+window.addEventListener('message',e=&gt;{
+ if(e.source!==parent)return;
+ if(e.data?.id==='twin-config-loaded'&amp;&amp;!touched&amp;&amp;typeof e.data.value==='string'){
+  try{
+   saved=validated(JSON.parse(e.data.value));layout=copy(saved);savedBefore=true;persisted=true;active=0;paint();
+  }catch{tell('기존 구성을 읽을 수 없어 기본 화면을 표시했습니다.','error')}
+ }
+ if(e.data?.id==='twin-config-result'){
+  persisted=e.data.ok===true;status();
+  tell(persisted?'이 브라우저에 저장했습니다. 다음에 이 파일을 열면 같은 구성이 표시됩니다.':'브라우저에서 저장을 허용하지 않아 이 페이지에서만 유지됩니다.',persisted?'':'error');
+ }
+});
+$('tiles').onclick=e=&gt;{
+ let b=e.target.closest('button[data-remove]');
+ if(!b)return;
+ try{
+  const n=+b.dataset.remove;
+  change({list:layout.filter((w,i)=&gt;i!==n),focus:Math.max(0,n-1),desc:METRICS[layout[n].m][0]+' 항목을 제거했습니다.'});
+ }catch(err){tell(err.message,'error')}
+};
+$('prompt').oninput=status;
+$('prompt').onkeydown=e=&gt;{
+ if(e.key==='Enter'&amp;&amp;!e.shiftKey&amp;&amp;!e.isComposing&amp;&amp;e.keyCode!==229){e.preventDefault();run(e.currentTarget.value)}
+};
+$('send').onclick=()=&gt;{run($('prompt').value);$('prompt').focus({preventScroll:true})};
+$('undo').onclick=restore;$('discard').onclick=discard;$('save').onclick=save;$('reset').onclick=defaults;
+$('clear').onclick=()=&gt;{$('log').replaceChildren();waiting=null;welcome()};
+$('advance').onclick=()=&gt;{now+=10;paint();tell(clock(now)+' 기준으로 모의 데이터를 갱신했어요. 화면 구성은 유지됩니다.')};
+$('offline').onchange=()=&gt;{status();tell($('offline').checked?'서버 중단 시험 중입니다. 채팅 편집이 일시 중지됩니다. 데이터 갱신은 계속할 수 있어요.':'채팅 편집을 다시 사용할 수 있어요.')};
+for(const [label,request] of [['오늘 실적','오늘 생산량과 불량률만 보여줘'],['8시간 추이 추가','아래에 최근 8시간 생산량을 시간대별 막대그래프로 추가해줘'],['불량률 강조','불량률이 2%를 넘으면 빨간색으로 표시해줘'],['유형별 비중','불량 유형을 원형 차트로 추가해줘']]){
+ let b=document.createElement('button');b.textContent=label;b.title=request;b.onclick=()=&gt;run(request);$('examples').append(b)
+}
+welcome();paint();
+parent.postMessage({id:'twin-config-load'},'*');
+const measure=()=&gt;parent.postMessage({id:'panel-height',height:document.body.offsetHeight},'*');
+new ResizeObserver(measure).observe(document.body);
+measure();
+
 })();
 &lt;/script&gt;
-
-&lt;script&gt;const measure=()=&gt;parent.postMessage({id:'panel-height',height:document.body.offsetHeight},'*');new ResizeObserver(measure).observe(document.body);measure()&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div><p class="printnote">화면 변경과 AI 중단 시험은 HTML에서 이용할 수 있습니다.</p>
+&lt;/body&gt;
+&lt;/html&gt;"></iframe></div><p class="printnote">대화형 편집과 AI 서버 중단 시험은 HTML에서 이용할 수 있습니다.</p>
 <p>이 구조에서는 <strong>AI 서버가 중단되어도 기존에 저장된 정보창과 데이터 모니터링 기능을 유지</strong>할 수 있습니다.</p>
 
 <h3 id="q1-7" data-section><em>07</em>폐쇄망 환경에서 고려해야 할 사항</h3>
@@ -1892,10 +2286,32 @@ function update(){
  }
 }
 window.addEventListener("scroll",update,{passive:true});window.addEventListener("resize",update);update();
+const frame=$("panel-demo");
+const panelKey="factory-notes.pk03.layout.v2";
+function loadConfig(){
+ let value=null;
+ try{value=localStorage.getItem(panelKey)}catch{}
+ frame.contentWindow.postMessage({id:"twin-config-loaded",value},"*");
+}
+frame.addEventListener("load",loadConfig);
 window.addEventListener("message",e=>{
- const f=$("panel-demo");
- if(e.source===f.contentWindow&&e.data?.id==="panel-height"&&Number.isFinite(e.data.height))f.style.height=Math.max(320,Math.min(1040,Math.ceil(e.data.height)+5))+"px";
+ if(e.source!==frame.contentWindow||e.origin!=="null")return;
+ if(e.data?.id==="panel-height"&&Number.isFinite(e.data.height)){
+  frame.style.height=Math.max(320,Math.min(1800,Math.ceil(e.data.height)+2))+"px";
+ }
+ if(e.data?.id==="twin-config-load")loadConfig();
+ if(e.data?.id==="twin-config-save"&&typeof e.data.value==="string"&&e.data.value.length<4000){
+  let ok=false;
+  try{
+   const widgets=JSON.parse(e.data.value);
+   if(Array.isArray(widgets)&&widgets.length>0&&widgets.length<=8){
+    localStorage.setItem(panelKey,JSON.stringify(widgets));ok=true;
+   }
+  }catch{}
+  frame.contentWindow.postMessage({id:"twin-config-result",ok},"*");
+ }
 });
+loadConfig();
 const entries=targets.map(t=>{
  let parts=[],n=t.nextElementSibling;
  while(n&&!n.matches("[data-section]")){if(!n.classList.contains("mock"))parts.push(n.textContent);n=n.nextElementSibling}
